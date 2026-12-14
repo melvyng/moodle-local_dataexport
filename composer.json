@@ -1,0 +1,14 @@
+{
+    "name": "openranger/moodle-local_dataexport",
+    "description": "Moodle local plugin for SQL TXT exports and verified SFTP transfers",
+    "type": "moodle-local",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.1",
+        "phpseclib/phpseclib": "^3.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

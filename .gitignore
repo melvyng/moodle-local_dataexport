@@ -1,0 +1,29 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+secrets/
+config.local.php
+
+# Generated export files
+*.txt
+*.log
+
+# Temporary files
+tmp/
+temp/

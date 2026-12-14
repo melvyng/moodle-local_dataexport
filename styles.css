@@ -1,0 +1,11 @@
+/* local_dataexport - plugin styles */
+
+/* Export log panel */
+.local-dataexport-log {
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 0.85em;
+    max-height: 400px;
+    overflow-y: auto;
+}
